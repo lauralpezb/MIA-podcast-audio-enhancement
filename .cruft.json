@@ -1,0 +1,34 @@
+{
+  "template": "https://github.com/JoseRZapata/data-science-project-template",
+  "commit": "cf757af41e69a82591766dd34ea16d62886f0df6",
+  "checkout": null,
+  "context": {
+    "cookiecutter": {
+      "project_name": "Template data science container",
+      "repo_name": "template-data-science-container",
+      "github_username": "",
+      "author_name": "Jose R. Zapata",
+      "author_email": "joserzapata.github.io",
+      "description": "Template for data science and AI Projects with the last stable version of python and devcontainer",
+      "compatible_python_versions": "3.12",
+      "mkdocs": false,
+      "codecov": false,
+      "license": "MIT License",
+      "_copy_without_render": [
+        ".code_quality/*",
+        ".vscode/*",
+        "config/*",
+        "data/*",
+        "src/*",
+        "tests/*",
+        ".editorconfig",
+        ".pre-commit-config.yaml",
+        "codecov.yaml",
+        "docs/*"
+      ],
+      "_template": "https://github.com/JoseRZapata/data-science-project-template",
+      "_commit": "cf757af41e69a82591766dd34ea16d62886f0df6"
+    }
+  },
+  "directory": null
+}
